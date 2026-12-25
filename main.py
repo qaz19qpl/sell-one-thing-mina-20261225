@@ -33,7 +33,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
         fh.write(text + "\n")
-    print(f"wrote entry.txt ({len(text)} chars)")
+    print(f"wrote entry.txt ({len(text)} of 1000 chars, sold 83/100)")
 
 
 if __name__ == "__main__":
